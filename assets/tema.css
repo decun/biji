@@ -201,3 +201,43 @@ main { display: flex; flex-direction: column; gap: var(--gap); flex: 1; }
 .no-meaning .es-hide { visibility: hidden; }
 html { height: 100%; }
 body { min-height: 100dvh; }
+
+/* ---------- preguntas y respuestas ---------- */
+.qa-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.qa-tools .label { font-family: var(--font-pinyin); font-weight: 700; font-size: 1rem; }
+.qa-tools .label [lang] { font-family: var(--font-han); }
+.qa-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.qa { --q-fs: clamp(1.5rem, 3vw, 1.9rem); border: 3px solid var(--edge); padding: 10px 14px 14px; display: grid; gap: 12px; scroll-margin-top: 12px; }
+.qa.pick { background: color-mix(in srgb, var(--bar) 16%, transparent); box-shadow: 0 0 0 4px var(--bar); }
+.qa-head { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: start; }
+/* El número va a la altura de los caracteres de la primera línea, no del pinyin. */
+.qa-num { display: grid; place-items: center; min-width: 2rem; height: 2rem; padding: 0 4px; margin-top: calc((var(--q-fs) * 2.2 - 2rem) / 2); font-family: var(--font-pinyin); font-weight: 700; font-size: 1rem; font-variant-numeric: tabular-nums; background: var(--bar); color: var(--bar-ink); border: 3px solid var(--edge); }
+.qa-q .zh { font-size: var(--q-fs); }
+.qa-body { display: grid; gap: 10px; }
+.qa-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tab { font: inherit; font-weight: 700; font-size: 1.05rem; line-height: 1.35; padding: 2px 12px; color: var(--ink); background: var(--paper); border: 3px solid var(--edge); cursor: pointer; }
+.tab .es, .qa-actions .es { font-family: var(--font-pinyin); font-weight: 700; font-size: .92rem; letter-spacing: 0; }
+@media (hover: hover) { .tab:hover { background: color-mix(in srgb, var(--bar) 30%, var(--paper)); } }
+.tab[aria-pressed="true"] { background: var(--bar); color: var(--bar-ink); }
+.tab:focus-visible { outline: 3px solid var(--bar); outline-offset: 3px; }
+.ans { display: grid; gap: 4px; padding-left: 12px; border-left: 6px solid var(--bar); }
+.ans[hidden] { display: none; }
+.ans .zh, .alt .zh { font-weight: 700; font-size: clamp(1.35rem, 2.6vw, 1.65rem); }
+.alt { display: grid; gap: 4px; padding: 8px 12px 10px; border: 2px dashed var(--edge); }
+.alt .when { margin: 0; font-family: var(--font-pinyin); font-weight: 700; font-size: .95rem; }
+.qa-note { margin: 0; font-family: var(--font-pinyin); font-weight: 500; font-size: .95rem; line-height: 1.45; }
+.qa-note [lang] { font-family: var(--font-han); font-weight: 700; }
+/* Al ensayar (respuestas escondidas) cada tarjeta muestra su botón para ver la respuesta. */
+.qa-actions { display: none; flex-wrap: wrap; gap: 8px; }
+.no-answers .qa-actions { display: flex; }
+.no-answers .qa:not(.open) .qa-body, .no-answers .qa:not(.open) .qa-next, .no-answers .qa.open .qa-reveal { display: none; }
+/* Datos de ejemplo: lo marcado así se cambia por lo propio. */
+.qa .zh .k .rb, .swap { background: color-mix(in srgb, var(--bar) 30%, transparent); color: inherit; box-shadow: none; border-bottom: 3px dashed var(--edge); padding: 0 .1em; }
+.swap { font-weight: 700; }
+/* Aire entre el pinyin de palabras vecinas, y pinyin algo más grande en las respuestas. */
+.qa .zh rt { padding-inline: .22em; }
+.ans .zh rt, .alt .zh rt { font-size: .54em; }
+/* Los nombres de los botones no se parten entre dos líneas. */
+.lead [lang] { white-space: nowrap; }
+/* En pantallas anchas las traducciones no se estiran de lado a lado. */
+.qa .tr, .qa-note { max-width: 72ch; }

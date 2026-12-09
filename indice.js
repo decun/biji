@@ -6,5 +6,11 @@ window.CUADERNO = [
     entradas: [
       { ruta: "yufa/yaoshi/", han: "要是…的话，就…", py: "yàoshi … dehuà, jiù …", es: "si…, entonces…" }
     ]
+  },
+  {
+    han: "问答", py: "wèndá", es: "preguntas y respuestas",
+    entradas: [
+      { ruta: "wenda/", han: "考试问答", py: "kǎoshì wèndá", es: "17 preguntas para el examen, con respuesta corta y larga" }
+    ]
   }
 ];

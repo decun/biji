@@ -1,6 +1,6 @@
 # 笔记 · bǐjì
 
-*Cuaderno de chino.* Aquí voy anotando las estructuras que aprendo, cada una con su fórmula, cuándo se usa, ejemplos con pinyin y preguntas para repasar.
+*Cuaderno de chino.* Aquí voy anotando las estructuras que aprendo, cada una con su fórmula, cuándo se usa, ejemplos con pinyin y preguntas para repasar, y también las preguntas y respuestas que estudio para los exámenes.
 
 ## Rutas
 
@@ -8,14 +8,16 @@
 | --- | --- |
 | `/` | La portada: todas las entradas del cuaderno, por sección |
 | `/yufa/<estructura>/` | 语法 (yǔfǎ), gramática: una carpeta por estructura, con el nombre en pinyin |
+| `/wenda/` | 问答 (wèndá), preguntas y respuestas: una sola página con el banco de preguntas para practicar hablando, cada una con respuesta corta y larga |
 
 Entradas hasta ahora:
 
-| Ruta | Estructura | Significado |
+| Ruta | Entrada | Qué es |
 | --- | --- | --- |
 | `/yufa/yaoshi/` | 要是…的话，就… | si…, entonces… |
+| `/wenda/` | 考试问答 | 17 preguntas para el examen: 13 cortas y 4 de un minuto |
 
-Si más adelante hay vocabulario u otro tipo de apuntes, va en su propia sección al mismo nivel que `yufa/` (por ejemplo `shengci/` para 生词, palabras nuevas).
+Si más adelante hay vocabulario u otro tipo de apuntes, va en su propia sección al mismo nivel que `yufa/` y `wenda/` (por ejemplo `shengci/` para 生词, palabras nuevas).
 
 ## Cómo está armado
 
@@ -27,10 +29,14 @@ assets/
   tema.js             colores, botones de pinyin y traducción, frases con pinyin
   portada.js          dibuja la portada desde indice.js
   estructura.js       dibuja una página de estructura desde su datos.js
+  wenda.js            dibuja las preguntas y respuestas desde wenda/datos.js
 yufa/
   yaoshi/
     index.html        cáscara de la página (igual para todas)
     datos.js          el contenido: fórmula, casos, notas y preguntas
+wenda/
+  index.html          cáscara de la página
+  datos.js            las preguntas, por grupos, con sus respuestas
 ```
 
 ## Agregar una estructura
@@ -40,6 +46,14 @@ yufa/
 3. Anotarla en `indice.js` para que aparezca en la portada.
 4. Sumarla a la tabla de entradas de este README.
 
+## Agregar o cambiar preguntas
+
+Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una ventana) y cada una lleva su traducción, una respuesta corta y una larga. Opcionalmente lleva otra respuesta posible (por ejemplo, para contestar que no) y una nota.
+
+- Para cambiar un dato de ejemplo por el propio, se edita la palabra y su pinyin en la frase: `北京|Běijīng|k`. El `|k` final es lo que la deja marcada como dato de ejemplo; al poner el dato real se puede quitar.
+- Para sumar preguntas de otro examen, se agrega otro grupo al final de `grupos`.
+- La pregunta de la fecha no lleva respuestas escritas: se arman solas con el día en que se abre la página.
+
 ## Botones y teclas
 
 | Botón | Tecla | Qué hace |
@@ -47,3 +61,5 @@ yufa/
 | 拼音 | `P` | muestra u oculta el pinyin |
 | 意思 | `S` | muestra u oculta las traducciones |
 | 颜色 | `C` | cambia los colores: pastel, rojo y noche |
+| 答案 | `R` | en `/wenda/`: muestra u oculta las respuestas, para ensayar |
+| 随机 | `A` | en `/wenda/`: salta a una pregunta al azar con la respuesta escondida |
