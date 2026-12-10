@@ -214,12 +214,17 @@ body { min-height: 100dvh; }
 .qa-num { display: grid; place-items: center; min-width: 2rem; height: 2rem; padding: 0 4px; margin-top: calc((var(--q-fs) * 2.2 - 2rem) / 2); font-family: var(--font-pinyin); font-weight: 700; font-size: 1rem; font-variant-numeric: tabular-nums; background: var(--bar); color: var(--bar-ink); border: 3px solid var(--edge); }
 .qa-q .zh { font-size: var(--q-fs); }
 .qa-body { display: grid; gap: 10px; }
-.qa-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-.tab { font: inherit; font-weight: 700; font-size: 1.05rem; line-height: 1.35; padding: 2px 12px; color: var(--ink); background: var(--paper); border: 3px solid var(--edge); cursor: pointer; }
-.tab .es, .qa-actions .es { font-family: var(--font-pinyin); font-weight: 700; font-size: .92rem; letter-spacing: 0; }
+/* Selector de largo: casillas pegadas y del mismo ancho, con la palabra en chino arriba y en
+   español abajo, para que las tres quepan en una fila también en un celular angosto. */
+.qa-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 22rem; }
+.qa-tools .qa-tabs { flex: 1 1 15rem; }
+.tab { display: grid; justify-items: center; font: inherit; font-weight: 700; font-size: 1.05rem; line-height: 1.25; padding: 3px 6px 4px; color: var(--ink); background: var(--paper); border: 3px solid var(--edge); cursor: pointer; }
+.tab + .tab { margin-left: -3px; }
+.tab .es { font-family: var(--font-pinyin); font-weight: 700; font-size: .85rem; letter-spacing: 0; }
+.qa-actions .es { font-family: var(--font-pinyin); font-weight: 700; font-size: .92rem; letter-spacing: 0; }
 @media (hover: hover) { .tab:hover { background: color-mix(in srgb, var(--bar) 30%, var(--paper)); } }
 .tab[aria-pressed="true"] { background: var(--bar); color: var(--bar-ink); }
-.tab:focus-visible { outline: 3px solid var(--bar); outline-offset: 3px; }
+.tab:focus-visible { outline: 3px solid var(--bar); outline-offset: 3px; position: relative; z-index: 1; }
 .ans { display: grid; gap: 4px; padding-left: 12px; border-left: 6px solid var(--bar); }
 .ans[hidden] { display: none; }
 .ans .zh, .alt .zh { font-weight: 700; font-size: clamp(1.35rem, 2.6vw, 1.65rem); }

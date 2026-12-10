@@ -6,17 +6,18 @@
 
    Cada pregunta lleva:
      q, qes        la pregunta y su traducción
-     corta, larga  las dos respuestas, cada una { zh, es }
+     minima, corta, larga
+                   las tres respuestas, de la más breve a la más completa; cada una { zh, es }
      otra          otra respuesta posible { cuando, zh, es }      (opcional)
      nota          un comentario en español                       (opcional)
-     fecha: true   en vez de corta y larga: se arman solas con la fecha de hoy
+     fecha: true   en vez de las tres respuestas: se arman solas con la fecha de hoy
 
-   En cada grupo, «abre» dice qué respuesta se ve primero: "corta" o "larga". */
+   En cada grupo, «abre» dice qué respuesta se ve primero: "minima", "corta" o "larga". */
 window.WENDA = {
   han: "问答",
   py: "wèndá",
   es: "preguntas y respuestas",
-  intro: "Preguntas para estudiar el examen. Cada una tiene una respuesta corta y una larga: se elige con <span lang='zh-Hans'>短</span> o <span lang='zh-Hans'>长</span>. Para ensayar, esconde las respuestas con <span lang='zh-Hans'>答案</span> o pide una pregunta al azar con <span lang='zh-Hans'>随机</span>, contesta en voz alta y después toca «ver respuesta» para comparar.",
+  intro: "Preguntas para estudiar el examen. Cada una tiene tres respuestas, de la más breve a la más completa: se elige con <span lang='zh-Hans'>最短</span>, <span lang='zh-Hans'>短</span> o <span lang='zh-Hans'>长</span>. Para ensayar, esconde las respuestas con <span lang='zh-Hans'>答案</span> o pide una pregunta al azar con <span lang='zh-Hans'>随机</span>, contesta en voz alta y después toca «ver respuesta» para comparar.",
 
   grupos: [
     {
@@ -25,6 +26,10 @@ window.WENDA = {
         {
           q: "放假|fàngjià 以后|yǐhòu 你|nǐ 打算|dǎsuàn 去|qù 哪儿|nǎr 旅行|lǚxíng ？",
           qes: "¿Adónde piensas viajar cuando salgas de vacaciones?",
+          minima: {
+            zh: "我|wǒ 打算|dǎsuàn 去|qù 北京|Běijīng|k 。",
+            es: "Pienso ir a Pekín."
+          },
           corta: {
             zh: "放假|fàngjià 以后|yǐhòu ， 我|wǒ 打算|dǎsuàn 去|qù 北京|Běijīng|k 旅行|lǚxíng 。",
             es: "Cuando salga de vacaciones, pienso viajar a Pekín."
@@ -37,6 +42,10 @@ window.WENDA = {
         {
           q: "你|nǐ 去过|qùguo 中国|Zhōngguó 吗|ma ？",
           qes: "¿Has estado en China?",
+          minima: {
+            zh: "我|wǒ 去过|qùguo 中国|Zhōngguó 。",
+            es: "He estado en China."
+          },
           corta: {
             zh: "去过|qùguo ， 我|wǒ 去过|qùguo 深圳|Shēnzhèn 和|hé 上海|Shànghǎi 。",
             es: "Sí, he estado en Shenzhen y en Shanghái."
@@ -49,6 +58,10 @@ window.WENDA = {
         {
           q: "你|nǐ 最|zuì 想|xiǎng 和|hé 谁|shéi 一起|yìqǐ 去|qù 旅行|lǚxíng ？",
           qes: "¿Con quién tienes más ganas de viajar?",
+          minima: {
+            zh: "和|hé 我的|wǒ_de 家人|jiārén|k 。",
+            es: "Con mi familia."
+          },
           corta: {
             zh: "我|wǒ 最|zuì 想|xiǎng 和|hé 我的|wǒ_de 家人|jiārén|k 一起|yìqǐ 去|qù 旅行|lǚxíng 。",
             es: "Con quien más quiero viajar es con mi familia."
@@ -61,6 +74,10 @@ window.WENDA = {
         {
           q: "你|nǐ 养过|yǎngguo 小动物|xiǎo_dòngwù 吗|ma ？",
           qes: "¿Has tenido alguna mascota?",
+          minima: {
+            zh: "我|wǒ 养过|yǎngguo 一只|yì_zhī 小狗|xiǎo_gǒu|k 。",
+            es: "He tenido un perrito."
+          },
           corta: {
             zh: "我|wǒ 养过|yǎngguo 一只|yì_zhī 小狗|xiǎo_gǒu|k ， 它|tā 非常|fēicháng 可爱|kě'ài 。",
             es: "He tenido un perrito; era muy lindo."
@@ -78,6 +95,10 @@ window.WENDA = {
         {
           q: "你|nǐ 每天|měitiān 早上|zǎoshang 几点|jǐ_diǎn 起床|qǐchuáng ？",
           qes: "¿A qué hora te levantas todos los días?",
+          minima: {
+            zh: "我|wǒ 七点|qī_diǎn|k 起床|qǐchuáng 。",
+            es: "Me levanto a las siete."
+          },
           corta: {
             zh: "我|wǒ 每天|měitiān 早上|zǎoshang 七点|qī_diǎn|k 起床|qǐchuáng 。",
             es: "Me levanto todos los días a las siete."
@@ -90,6 +111,10 @@ window.WENDA = {
         {
           q: "你|nǐ 今天|jīntiān 早上|zǎoshang 吃了|chī_le 什么|shénme ？",
           qes: "¿Qué comiste esta mañana?",
+          minima: {
+            zh: "我|wǒ 吃了|chī_le 面包|miànbāo|k 和|hé 水果|shuǐguǒ|k 。",
+            es: "Comí pan y fruta."
+          },
           corta: {
             zh: "今天|jīntiān 早上|zǎoshang 我|wǒ 吃了|chī_le 面包|miànbāo|k 和|hé 水果|shuǐguǒ|k ， 还|hái 喝了|hē_le 一杯|yì_bēi 咖啡|kāfēi|k 。",
             es: "Esta mañana comí pan y fruta, y además tomé un café."
@@ -102,6 +127,10 @@ window.WENDA = {
         {
           q: "你们|nǐmen 家|jiā 附近|fùjìn 有没有|yǒu_méiyǒu 医院|yīyuàn ？",
           qes: "¿Hay algún hospital cerca de tu casa?",
+          minima: {
+            zh: "有|yǒu ， 很|hěn 近|jìn 。",
+            es: "Sí, queda muy cerca."
+          },
           corta: {
             zh: "我们|wǒmen 家|jiā 附近|fùjìn 有|yǒu 一个|yí_ge 医院|yīyuàn ， 走路|zǒulù 十分钟|shí_fēnzhōng|k 就|jiù 到了|dào_le 。",
             es: "Cerca de mi casa hay un hospital; caminando se llega en diez minutos."
@@ -119,6 +148,10 @@ window.WENDA = {
         {
           q: "你|nǐ 喜欢|xǐhuan 什么|shénme 颜色|yánsè ？",
           qes: "¿Qué color te gusta?",
+          minima: {
+            zh: "我|wǒ 喜欢|xǐhuan 蓝色|lánsè|k 。",
+            es: "Me gusta el azul."
+          },
           corta: {
             zh: "我|wǒ 最|zuì 喜欢|xǐhuan 蓝色|lánsè|k 。",
             es: "Mi color favorito es el azul."
@@ -131,6 +164,10 @@ window.WENDA = {
         {
           q: "请问|qǐngwèn 这儿|zhèr 有|yǒu 厕所|cèsuǒ 吗|ma ？",
           qes: "Disculpa, ¿hay un baño por aquí?",
+          minima: {
+            zh: "有|yǒu ， 在|zài 二楼|èr_lóu|k 。",
+            es: "Sí, en el segundo piso."
+          },
           corta: {
             zh: "有|yǒu ， 厕所|cèsuǒ 在|zài 二楼|èr_lóu|k ， 电梯|diàntī|k 的|de 旁边|pángbiān 。",
             es: "Sí, el baño está en el segundo piso, al lado del ascensor."
@@ -143,6 +180,10 @@ window.WENDA = {
         {
           q: "你|nǐ 会|huì 骑|qí 自行车|zìxíngchē 吗|ma ？",
           qes: "¿Sabes andar en bicicleta?",
+          minima: {
+            zh: "我|wǒ 会|huì 骑|qí 自行车|zìxíngchē 。",
+            es: "Sé andar en bicicleta."
+          },
           corta: {
             zh: "我|wǒ 会|huì 骑|qí 自行车|zìxíngchē ， 我|wǒ 小时候|xiǎoshíhou 就|jiù 学会了|xuéhuì_le 。",
             es: "Sí sé andar en bicicleta; aprendí de niño."
@@ -161,6 +202,10 @@ window.WENDA = {
         {
           q: "你|nǐ 有|yǒu 时间|shíjiān 一起|yìqǐ 去|qù 喝|hē 咖啡|kāfēi 吗|ma ？",
           qes: "¿Tienes tiempo para ir a tomar un café juntos?",
+          minima: {
+            zh: "有|yǒu 时间|shíjiān ， 走|zǒu 吧|ba ！",
+            es: "Sí tengo tiempo, ¡vamos!"
+          },
           corta: {
             zh: "有|yǒu 时间|shíjiān ， 我们|wǒmen 下课|xiàkè 以后|yǐhòu 一起|yìqǐ 去|qù 吧|ba 。",
             es: "Sí tengo tiempo; vamos juntos después de clase."
@@ -178,6 +223,10 @@ window.WENDA = {
         {
           q: "你|nǐ 吃过|chīguo 中国菜|Zhōngguó_cài 吗|ma ？",
           qes: "¿Has comido comida china?",
+          minima: {
+            zh: "吃过|chīguo ， 很|hěn 好吃|hǎochī 。",
+            es: "Sí, y es muy rica."
+          },
           corta: {
             zh: "我|wǒ 吃过|chīguo 中国菜|Zhōngguó_cài ， 我|wǒ 最|zuì 喜欢|xǐhuan 吃|chī 饺子|jiǎozi|k 。",
             es: "Sí he comido comida china; lo que más me gusta son los jiaozi, las empanaditas chinas."
@@ -201,6 +250,10 @@ window.WENDA = {
         {
           q: "请|qǐng 介绍|jièshào 一下|yíxià 你的|nǐ_de 一个|yí_ge 好|hǎo 朋友|péngyou 。",
           qes: "Presenta a un buen amigo tuyo.",
+          minima: {
+            zh: "我的|wǒ_de 好|hǎo 朋友|péngyou 叫|jiào 安娜|Ānnà|k 。 她|tā 很|hěn 聪明|cōngming ， 也|yě 很|hěn 热情|rèqíng 。",
+            es: "Mi buena amiga se llama Ana. Es muy inteligente y también muy cálida."
+          },
           corta: {
             zh: "我的|wǒ_de 好|hǎo 朋友|péngyou 叫|jiào 安娜|Ānnà|k ， 她|tā 是|shì 大学生|dàxuéshēng|k 。 她|tā 又|yòu 聪明|cōngming 又|yòu 热情|rèqíng ， 我们|wǒmen 常常|chángcháng 一起|yìqǐ 喝|hē 咖啡|kāfēi 、 看|kàn 电影|diànyǐng 。",
             es: "Mi buena amiga se llama Ana y es universitaria. Es inteligente y cálida; solemos tomar café y ver películas juntos."
@@ -214,6 +267,10 @@ window.WENDA = {
         {
           q: "你|nǐ 每天|měitiān 起床|qǐchuáng 以后|yǐhòu 都|dōu 会|huì 做|zuò 些|xiē 什么|shénme ？",
           qes: "¿Qué sueles hacer cada día después de levantarte?",
+          minima: {
+            zh: "我|wǒ 先|xiān 洗澡|xǐzǎo ， 然后|ránhòu 吃|chī 早饭|zǎofàn 。",
+            es: "Primero me ducho y después tomo desayuno."
+          },
           corta: {
             zh: "我|wǒ 每天|měitiān 七点|qī_diǎn|k 起床|qǐchuáng 。 起床|qǐchuáng 以后|yǐhòu ， 我|wǒ 先|xiān 刷牙|shuāyá 、 洗澡|xǐzǎo ， 然后|ránhòu 吃|chī 早饭|zǎofàn 。 八点|bā_diǎn|k 我|wǒ 去|qù 上课|shàngkè|k 。",
             es: "Todos los días me levanto a las siete. Después de levantarme, primero me cepillo los dientes y me ducho, y luego tomo desayuno. A las ocho me voy a clases."
@@ -227,6 +284,10 @@ window.WENDA = {
         {
           q: "你|nǐ 觉得|juéde 养|yǎng 小动物|xiǎo_dòngwù 麻烦|máfan 吗|ma ？",
           qes: "¿Te parece que tener una mascota da mucho trabajo?",
+          minima: {
+            zh: "有点儿|yǒudiǎnr 麻烦|máfan ， 可是|kěshì 很|hěn 有意思|yǒu_yìsi 。",
+            es: "Da un poco de trabajo, pero es muy entretenido."
+          },
           corta: {
             zh: "我|wǒ 觉得|juéde 有点儿|yǒudiǎnr 麻烦|máfan ， 因为|yīnwèi 每天|měitiān 要|yào 给|gěi 它|tā 吃|chī 东西|dōngxi ， 还要|hái_yào 带|dài 它|tā 出去|chūqù 散步|sànbù 。 可是|kěshì 小动物|xiǎo_dòngwù 很|hěn 可爱|kě'ài ， 所以|suǒyǐ 我|wǒ 还是|háishi 想|xiǎng 养|yǎng 。",
             es: "Creo que da un poco de trabajo, porque todos los días hay que darle de comer y además sacarla a pasear. Pero las mascotas son muy lindas, así que igual quiero tener una."
@@ -239,6 +300,10 @@ window.WENDA = {
         {
           q: "请|qǐng 介绍|jièshào 一个|yí_ge 你|nǐ 去过|qùguo 的|de 地方|dìfang 。",
           qes: "Presenta un lugar donde hayas estado.",
+          minima: {
+            zh: "我|wǒ 去过|qùguo 深圳|Shēnzhèn 。 那里|nàli 很大|hěn_dà ， 也|yě 很|hěn 漂亮|piàoliang 。",
+            es: "He estado en Shenzhen. Es muy grande y también muy bonita."
+          },
           corta: {
             zh: "我|wǒ 去过|qùguo 中国|Zhōngguó 的|de 深圳|Shēnzhèn 。 那里|nàli 有|yǒu 很多|hěn_duō 很高|hěn_gāo 的|de 楼|lóu ， 华为大学|Huáwéi_Dàxué 也|yě 很|hěn 漂亮|piàoliang 。 我|wǒ 很|hěn 喜欢|xǐhuan 深圳|Shēnzhèn ， 以后|yǐhòu 还|hái 想|xiǎng 再|zài 去|qù 。",
             es: "He estado en Shenzhen, en China. Ahí hay muchos edificios muy altos, y la Universidad Huawei también es muy bonita. Me gusta mucho Shenzhen y más adelante quiero volver."

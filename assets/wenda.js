@@ -1,5 +1,5 @@
 /* Dibuja el banco de preguntas y respuestas a partir de window.WENDA (wenda/datos.js).
-   Cada pregunta es una tarjeta con dos respuestas, corta y larga. Para ensayar se pueden
+   Cada pregunta es una tarjeta con tres respuestas: mínima, corta y larga. Para ensayar se pueden
    esconder todas las respuestas y pedir una pregunta al azar. */
 (function () {
   const { $, el, zhLine, win, start } = window.Biji;
@@ -40,6 +40,7 @@
     const anio = String(hoy.getFullYear());
     const anioPy = [...anio].map((c) => CIFRA_PY[Number(c)]).join("_") + "_nián";
     return {
+      minima: { zh: a.zh + " 。", es: a.dia + ", " + a.sem + "." },
       corta: { zh: "今天|jīntiān " + a.zh + " 。", es: "Hoy es " + a.dia + ", " + a.sem + "." },
       larga: {
         zh: "今天|jīntiān 是|shì " + anio + "年|" + anioPy + " " + a.zh + " 。 明天|míngtiān 是|shì " + b.zh + " 。",
@@ -49,6 +50,8 @@
   }
 
   /* --- piezas de una tarjeta --- */
+  /* Los tres largos de respuesta: clave en los datos, nombre en chino, en español y en plural. */
+  const LARGOS = [["minima", "最短", "mínima", "mínimas"], ["corta", "短", "corta", "cortas"], ["larga", "长", "larga", "largas"]];
   const cards = [];
   let n = 0;
 
@@ -72,8 +75,9 @@
     b.append(h, " ", e);
     return b;
   }
-  /* Deja a la vista la respuesta corta o la larga de una tarjeta. */
+  /* Deja a la vista una de las respuestas de una tarjeta, si la tarjeta la tiene. */
   function elegir(card, kind) {
+    if (!card.querySelector('.ans[data-kind="' + kind + '"]')) return;
     card.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", String(t.dataset.kind === kind)));
     card.querySelectorAll(".ans").forEach((a) => { a.hidden = a.dataset.kind !== kind; });
   }
@@ -97,7 +101,8 @@
     tabs.setAttribute("role", "group");
     tabs.setAttribute("aria-label", "Largo de la respuesta");
     body.append(tabs);
-    for (const [kind, han, es] of [["corta", "短", "corta"], ["larga", "长", "larga"]]) {
+    for (const [kind, han, es] of LARGOS) {
+      if (!r[kind]) continue;
       const t = boton("tab", han, es);
       t.dataset.kind = kind;
       t.addEventListener("click", () => elegir(card, kind));
@@ -125,6 +130,7 @@
 
     card.append(head, body, actions);
     elegir(card, abre);
+    if (!card.querySelector('.tab[aria-pressed="true"]')) elegir(card, card.querySelector(".tab").dataset.kind);
     cards.push(card);
     return card;
   }
@@ -135,11 +141,15 @@
   top.body.append(el("p", "lead", "Lo que va marcado <span class='swap'>así</span> es un dato de ejemplo (un nombre, una hora, un lugar): cámbialo por el tuyo."));
   const tools = el("div", "qa-tools");
   tools.append(el("span", "label", "<span lang='zh-Hans'>全部</span> todas:"));
-  for (const [kind, han, es] of [["corta", "短", "cortas"], ["larga", "长", "largas"]]) {
-    const b = boton("tab", han, es);
+  const todas = el("div", "qa-tabs");
+  todas.setAttribute("role", "group");
+  todas.setAttribute("aria-label", "Cambiar todas las respuestas");
+  for (const [kind, han, , plural] of LARGOS) {
+    const b = boton("tab", han, plural);
     b.addEventListener("click", () => cards.forEach((c) => elegir(c, kind)));
-    tools.append(b);
+    todas.append(b);
   }
+  tools.append(todas);
   top.body.append(tools);
   main.append(top.section);
 

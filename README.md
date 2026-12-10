@@ -8,7 +8,7 @@
 | --- | --- |
 | `/` | La portada: todas las entradas del cuaderno, por sección |
 | `/yufa/<estructura>/` | 语法 (yǔfǎ), gramática: una carpeta por estructura, con el nombre en pinyin |
-| `/wenda/` | 问答 (wèndá), preguntas y respuestas: una sola página con el banco de preguntas para practicar hablando, cada una con respuesta corta y larga |
+| `/wenda/` | 问答 (wèndá), preguntas y respuestas: una sola página con el banco de preguntas para practicar hablando, cada una con tres respuestas: mínima, corta y larga |
 
 Entradas hasta ahora:
 
@@ -48,7 +48,7 @@ wenda/
 
 ## Agregar o cambiar preguntas
 
-Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una ventana) y cada una lleva su traducción, una respuesta corta y una larga. Opcionalmente lleva otra respuesta posible (por ejemplo, para contestar que no) y una nota.
+Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una ventana) y cada una lleva su traducción y tres respuestas, de la más breve a la más completa: mínima (最短), corta (短) y larga (长). Opcionalmente lleva otra respuesta posible (por ejemplo, para contestar que no) y una nota.
 
 - Para cambiar un dato de ejemplo por el propio, se edita la palabra y su pinyin en la frase: `北京|Běijīng|k`. El `|k` final es lo que la deja marcada como dato de ejemplo; al poner el dato real se puede quitar.
 - Para sumar preguntas de otro examen, se agrega otro grupo al final de `grupos`.
