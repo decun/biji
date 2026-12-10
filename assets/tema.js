@@ -72,7 +72,29 @@
     try { localStorage.setItem("biji-skin", name); } catch (e) { /* sin almacenamiento: no pasa nada */ }
   }
 
+  /* Tres toques seguidos sobre una palabra con pinyin → página de trazos de esa palabra. */
+  function tripleToque() {
+    let last = null, n = 0, t = 0;
+    const back = document.querySelector("a.back");
+    const root = back ? back.getAttribute("href") : "./";
+    document.addEventListener("click", (e) => {
+      const w = e.target.closest(".zh .w");
+      if (!w) { last = null; n = 0; return; }
+      const now = Date.now();
+      n = (w === last && now - t < 700) ? n + 1 : 1;
+      last = w; t = now;
+      w.classList.add("tapping");
+      setTimeout(() => { if (Date.now() - t >= 700) w.classList.remove("tapping"); }, 750);
+      if (n >= 3) {
+        n = 0; w.classList.remove("tapping");
+        const han = w.querySelector(".rb").textContent.trim();
+        if (han) location.href = root + "bishun/?zi=" + encodeURIComponent(han);
+      }
+    });
+  }
+
   function start() {
+    tripleToque();
     document.querySelectorAll(".skin").forEach((b) => b.addEventListener("click", () => setSkin(b.dataset.skin)));
     try { setSkin(localStorage.getItem("biji-skin") || "pastel"); } catch (e) { setSkin("pastel"); }
     if ($("pinyin")) $("pinyin").addEventListener("click", () => toggle("no-pinyin", "pinyin"));

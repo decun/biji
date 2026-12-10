@@ -12,5 +12,11 @@ window.CUADERNO = [
     entradas: [
       { ruta: "wenda/", han: "考试问答", py: "kǎoshì wèndá", es: "17 preguntas para el examen, con respuesta mínima, corta y larga" }
     ]
+  },
+  {
+    han: "笔顺", py: "bǐshùn", es: "orden de los trazos",
+    entradas: [
+      { ruta: "bishun/", han: "写汉字", py: "xiě Hànzì", es: "cada carácter dibujado trazo por trazo, para practicar con el dedo, y las palabras que se arman con él" }
+    ]
   }
 ];

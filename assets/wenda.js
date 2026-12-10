@@ -139,6 +139,7 @@
   const top = win(W.han, W.py, W.es);
   top.body.append(el("p", "lead", W.intro));
   top.body.append(el("p", "lead", "Lo que va marcado <span class='swap'>así</span> es un dato de ejemplo (un nombre, una hora, un lugar): cámbialo por el tuyo."));
+  top.body.append(el("p", "lead", "Toca <b>tres veces</b> cualquier palabra con pinyin para verla dibujada trazo por trazo (<span lang='zh-Hans'>笔顺</span>)."));
   const tools = el("div", "qa-tools");
   tools.append(el("span", "label", "<span lang='zh-Hans'>全部</span> todas:"));
   const todas = el("div", "qa-tabs");

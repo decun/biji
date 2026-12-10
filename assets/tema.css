@@ -246,3 +246,36 @@ body { min-height: 100dvh; }
 .lead [lang] { white-space: nowrap; }
 /* En pantallas anchas las traducciones no se estiran de lado a lado. */
 .qa .tr, .qa-note { max-width: 72ch; }
+
+/* ---------- 笔顺 · orden de los trazos ---------- */
+.search { display: flex; gap: 8px; max-width: 520px; min-width: 0; }
+.search input { flex: 1; width: 100%; min-width: 0; font: inherit; font-family: var(--font-han); font-weight: 700; font-size: 1.2rem; padding: 8px 12px; color: var(--ink); background: var(--paper); border: 3px solid var(--edge); }
+.search input:focus-visible { outline: 3px solid var(--bar); outline-offset: 2px; }
+.zi-title { margin: 0; font-weight: 900; font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.9; }
+.zi-title rt { font-family: var(--font-pinyin); font-weight: 500; font-size: .42em; color: var(--pinyin); padding-bottom: .25em; }
+.no-pinyin .zi-title rt, .no-pinyin .zi-meta .py, .no-pinyin .word .py { visibility: hidden; }
+.zi-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.zi { display: grid; gap: 8px; justify-items: center; border: 3px solid var(--edge); padding: 12px; background: color-mix(in srgb, var(--bar) 10%, transparent); }
+.zi-head { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; }
+.zi-meta { min-width: 0; }
+.zi { max-width: 100%; }
+.zi-han { font-weight: 900; font-size: 2.2rem; line-height: 1.1; color: var(--ink); text-decoration: none; }
+a.zi-han { border-bottom: 3px solid var(--bar); }
+a.zi-han:hover { background: var(--bar); color: var(--bar-ink); }
+.zi-meta { display: grid; gap: 2px; font-family: var(--font-pinyin); font-weight: 500; font-size: .95rem; line-height: 1.3; }
+.zi-meta .py { color: var(--pinyin); font-weight: 700; }
+.zi-meta .strokes { font-size: .85rem; opacity: .8; }
+.zi-box { background: var(--paper); border: 3px solid var(--edge); line-height: 0; touch-action: none; }
+.mizi line { stroke: var(--edge); stroke-opacity: .25; stroke-width: 1; stroke-dasharray: 4 4; }
+.zi-acts { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.btn.small { font-size: .95rem; padding: 4px 10px; }
+.zi .fb { font-size: .92rem; text-align: center; max-width: 260px; }
+.entries.words { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.entry.word { gap: 2px; padding: 10px 12px; }
+.entry.word .han { font-size: clamp(1.4rem, 3.4vw, 1.8rem); }
+.entry.word .es { font-weight: 500; font-size: .95rem; }
+.zi-index { display: flex; flex-wrap: wrap; gap: 6px; }
+.zi-chip { font-weight: 900; font-size: 1.45rem; line-height: 1; padding: 8px 9px; border: 3px solid var(--edge); color: var(--ink); text-decoration: none; }
+.zi-chip:hover, .zi-chip:focus-visible { background: var(--bar); color: var(--bar-ink); outline: none; }
+.zh .w { cursor: pointer; }
+.zh .w.tapping .rb { outline: 3px solid var(--bar); outline-offset: 2px; }

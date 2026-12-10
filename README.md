@@ -9,6 +9,7 @@
 | `/` | La portada: todas las entradas del cuaderno, por sección |
 | `/yufa/<estructura>/` | 语法 (yǔfǎ), gramática: una carpeta por estructura, con el nombre en pinyin |
 | `/wenda/` | 问答 (wèndá), preguntas y respuestas: una sola página con el banco de preguntas para practicar hablando, cada una con tres respuestas: mínima, corta y larga |
+| `/bishun/?zi=汉字` | 笔顺 (bǐshùn), orden de los trazos: cada carácter de la palabra animado trazo por trazo, para practicar con el dedo, y las palabras del cuaderno que se arman con cada carácter. Sin `?zi=` muestra el índice de todos los caracteres |
 
 Entradas hasta ahora:
 
@@ -16,6 +17,7 @@ Entradas hasta ahora:
 | --- | --- | --- |
 | `/yufa/yaoshi/` | 要是…的话，就… | si…, entonces… |
 | `/wenda/` | 考试问答 | 17 preguntas para el examen: 13 cortas y 4 de un minuto |
+| `/bishun/` | 写汉字 | trazos de cualquier palabra; se llega también tocando tres veces una palabra en `/wenda/` o en `/yufa/` |
 
 Si más adelante hay vocabulario u otro tipo de apuntes, va en su propia sección al mismo nivel que `yufa/` y `wenda/` (por ejemplo `shengci/` para 生词, palabras nuevas).
 
@@ -30,6 +32,11 @@ assets/
   portada.js          dibuja la portada desde indice.js
   estructura.js       dibuja una página de estructura desde su datos.js
   wenda.js            dibuja las preguntas y respuestas desde wenda/datos.js
+  bishun.js           dibuja los trazos con Hanzi Writer y busca palabras en cidian.js
+  cidian.js           词典: caracteres y palabras del cuaderno con pinyin y significado en español
+  hanzi/              la librería Hanzi Writer (MIT), copiada para no depender del CDN
+  zi/                 datos de trazos de los caracteres del cuaderno (Make Me a Hanzi, licencia Arphic);
+                      un carácter que no esté aquí se baja del CDN de jsdelivr
 yufa/
   yaoshi/
     index.html        cáscara de la página (igual para todas)
@@ -54,6 +61,10 @@ Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una v
 - Para sumar preguntas de otro examen, se agrega otro grupo al final de `grupos`.
 - La pregunta de la fecha no lleva respuestas escritas: se arman solas con el día en que se abre la página.
 
+## Agregar palabras al diccionario
+
+`assets/cidian.js` tiene dos listas: `ZI` (un carácter → pinyin y significado) y `CI` (una palabra → pinyin y significado). Al abrir `/bishun/?zi=好`, la página muestra todas las palabras de `CI` que contienen 好. Si agregas una palabra con un carácter nuevo, agrégalo también a `ZI` y copia su JSON de trazos a `assets/zi/` (sale de `npm pack hanzi-writer-data`); si no, igual funciona, pero lo pide al CDN.
+
 ## Botones y teclas
 
 | Botón | Tecla | Qué hace |
@@ -63,3 +74,5 @@ Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una v
 | 颜色 | `C` | cambia los colores: pastel, rojo y noche |
 | 答案 | `R` | en `/wenda/`: muestra u oculta las respuestas, para ensayar |
 | 随机 | `A` | en `/wenda/`: salta a una pregunta al azar con la respuesta escondida |
+| 播放 | `Espacio` | en `/bishun/`: anima todos los caracteres seguidos; en cada carácter, 播放 lo anima, 一笔 agrega un trazo y 练习 te deja dibujarlo |
+| tres toques | — | en una palabra con pinyin de `/wenda/` o `/yufa/`: abre sus trazos en `/bishun/` |
