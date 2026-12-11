@@ -2,6 +2,14 @@
    Cada sección es una ventana de la portada; cada entrada, una tarjeta con su ruta. */
 window.CUADERNO = [
   {
+    han: "单元", py: "dānyuán", es: "módulos del curso Básico 3",
+    entradas: [
+      { ruta: "danyuan/7/", han: "第七课 · 你什么时候回来？", py: "dì qī kè", es: "fechas, 以前/以后, 或者/还是, 有点儿, verbos de dirección" },
+      { ruta: "danyuan/9/", han: "第九课 · 我以前养过鸟儿", py: "dì jiǔ kè", es: "experiencias con 过, cambios con 了, 以前…现在…, 对…熟悉" },
+      { ruta: "danyuan/10/", han: "第十课 · 她去医院了", py: "dì shí kè", es: "可能/肯定, 正在, 已经/还没, V完, 得, el cuerpo" }
+    ]
+  },
+  {
     han: "语法", py: "yǔfǎ", es: "gramática",
     entradas: [
       { ruta: "yufa/yaoshi/", han: "要是…的话，就…", py: "yàoshi … dehuà, jiù …", es: "si…, entonces…" }

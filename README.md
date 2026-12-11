@@ -7,6 +7,7 @@
 | Ruta | Qué hay |
 | --- | --- |
 | `/` | La portada: todas las entradas del cuaderno, por sección |
+| `/danyuan/<n>/` | 单元 (dānyuán), módulos del curso Básico 3: por cada clase, las palabras nuevas con ejemplos, la gramática, los textos con pinyin y traducción, y preguntas |
 | `/yufa/<estructura>/` | 语法 (yǔfǎ), gramática: una carpeta por estructura, con el nombre en pinyin |
 | `/wenda/` | 问答 (wèndá), preguntas y respuestas: una sola página con el banco de preguntas para practicar hablando, cada una con tres respuestas: mínima, corta y larga |
 | `/bishun/?zi=汉字` | 笔顺 (bǐshùn), orden de los trazos: cada carácter de la palabra animado trazo por trazo, para practicar con el dedo, y las palabras del cuaderno que se arman con cada carácter. Sin `?zi=` muestra el índice de todos los caracteres |
@@ -15,6 +16,9 @@ Entradas hasta ahora:
 
 | Ruta | Entrada | Qué es |
 | --- | --- | --- |
+| `/danyuan/7/` | 第七课 你什么时候回来？ | clases del 29/8, 5/9 y 12/9 |
+| `/danyuan/9/` | 第九课 我以前养过鸟儿 | clases del 7/11 y 14/11 |
+| `/danyuan/10/` | 第十课 她去医院了 | clases del 28/11 y 5/12 |
 | `/yufa/yaoshi/` | 要是…的话，就… | si…, entonces… |
 | `/wenda/` | 考试问答 | 17 preguntas para el examen: 13 cortas y 4 de un minuto |
 | `/bishun/` | 写汉字 | trazos de cualquier palabra; se llega también desde el infotip que abre un toque sobre una palabra en `/wenda/` o `/yufa/` |
@@ -33,6 +37,7 @@ assets/
   estructura.js       dibuja una página de estructura desde su datos.js
   wenda.js            dibuja las preguntas y respuestas desde wenda/datos.js
   tema.js             también el infotip de las palabras (carga hanzi-writer y cidian.js al primer toque)
+  danyuan.js          dibuja un módulo del curso desde danyuan/<n>/datos.js
   bishun.js           dibuja los trazos con Hanzi Writer y busca palabras en cidian.js
   cidian.js           词典: caracteres y palabras del cuaderno con pinyin y significado en español
   hanzi/              la librería Hanzi Writer (MIT), copiada para no depender del CDN
@@ -46,6 +51,10 @@ wenda/
   index.html          cáscara de la página
   datos.js            las preguntas, por grupos, con sus respuestas
 ```
+
+## Agregar o corregir un módulo
+
+El contenido de los módulos se escribe en `herramientas/build.py` en chino normal (sin pinyin) y el script lo convierte al formato compacto con `herramientas/pinyin_cuaderno.py` (jieba + pypinyin, con una lista de lecturas corregidas a mano). Para regenerar: `pip install pypinyin jieba` y `python3 herramientas/build.py` desde la raíz del repo. Si una lectura sale mal, se corrige en el diccionario de frases o en `SPLITS` de `pinyin_cuaderno.py`, no en el `datos.js` generado. Faltan los archivos de las clases del 26/9 al 31/10 (módulo 8 completo y el texto 2 del módulo 7).
 
 ## Agregar una estructura
 

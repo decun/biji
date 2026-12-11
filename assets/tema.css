@@ -295,3 +295,24 @@ a.zi-han:hover { background: var(--bar); color: var(--bar-ink); }
 .tip-es { font-size: 1rem; line-height: 1.4; }
 .tip-link { font-family: var(--font-pinyin); font-weight: 700; font-size: .95rem; color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--bar); justify-self: start; }
 .tip-link:hover { background: var(--bar); color: var(--bar-ink); }
+
+/* ---------- 单元 · módulos del curso ---------- */
+.lead.falta { border: 3px dashed var(--edge); padding: 8px 12px; }
+.vocab { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.voc { border: 3px solid var(--edge); padding: 12px 14px 14px; display: grid; gap: 6px; align-content: start; }
+.voc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.voc-han { font-weight: 900; font-size: clamp(1.6rem, 4vw, 2rem); line-height: 1.2; color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--bar); }
+.voc-han:hover { background: var(--bar); color: var(--bar-ink); }
+.voc-head .py { font-family: var(--font-pinyin); font-weight: 700; color: var(--pinyin); font-size: 1.05rem; }
+.voc-es { font-weight: 700; font-size: 1.02rem; }
+.voc-nota { margin: 0; font-family: var(--font-pinyin); font-weight: 500; font-size: .92rem; line-height: 1.4; opacity: .85; }
+.voc-ej { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; border-top: 2px dashed var(--edge); padding-top: 8px; }
+.voc-ej .tr { font-size: .95rem; }
+.zh.small { font-size: clamp(1.2rem, 2.4vw, 1.45rem); line-height: 2.1; }
+.case .py { font-family: var(--font-pinyin); font-weight: 500; color: var(--pinyin); font-size: .9em; }
+.dialog { display: grid; gap: 12px; }
+.line { display: grid; grid-template-columns: minmax(4.5em, auto) 1fr; gap: 10px; align-items: start; }
+.who { font-weight: 900; font-size: 1.05rem; padding: 4px 8px; border: 3px solid var(--edge); background: var(--bar); color: var(--bar-ink); justify-self: start; white-space: nowrap; }
+.line-body { display: grid; gap: 2px; min-width: 0; }
+@media (max-width: 520px) { .line { grid-template-columns: 1fr; gap: 4px; } }
+.no-pinyin .case .py { visibility: hidden; }
