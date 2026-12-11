@@ -25,6 +25,7 @@
   /* --- palabras nuevas --- */
   for (const g of M.shengci || []) {
     const w = win(g.han, "shēngcí", g.es);
+    w.section.classList.add("shengci");
     const grid = el("div", "vocab");
     for (const p of g.palabras) {
       const card = el("div", "voc");
@@ -127,6 +128,15 @@
     again.addEventListener("click", () => { build(); quiz.scrollIntoView({ block: "start" }); });
     build();
   }
+
+  /* --- solo palabras: esconde todo menos las listas, y en ellas solo deja palabra, pinyin y significado --- */
+  const onlyWords = () => {
+    const on = document.body.classList.toggle("solo-shengci");
+    const b = $("words"); if (b) b.setAttribute("aria-pressed", String(on));
+    if (on) window.scrollTo({ top: 0 });
+  };
+  if ($("words")) $("words").addEventListener("click", onlyWords);
+  document.addEventListener("keydown", (e) => { if (!e.metaKey && !e.ctrlKey && !e.altKey && e.key.toLowerCase() === "w" && e.target.tagName !== "INPUT") onlyWords(); });
 
   start();
 })();

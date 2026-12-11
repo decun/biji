@@ -1,4 +1,4 @@
-/* Módulo 7 del curso Básico 3, sacado de las presentaciones de clase. Generado con clases/build.py:
+/* Módulo 7 del curso Básico 3, sacado de las presentaciones de clase. Generado con herramientas/modulos.py:
    las frases van compactas «汉字|pinyin», |k marca la palabra clave. */
 window.DANYUAN = {
  "num": 7,
@@ -8,58 +8,43 @@ window.DANYUAN = {
  "clases": [
   "29 de agosto",
   "5 de septiembre",
-  "12 de septiembre"
+  "12 de septiembre",
+  "26 de septiembre"
  ],
- "falta": "Del texto 2 solo quedó la lista de palabras del 12 de septiembre; el diálogo, su gramática y los ejercicios no están en los archivos. Tampoco hay archivos del 26 de septiembre al 31 de octubre.",
+ "falta": "",
  "intro": "Hablar de fechas y de planes: cuándo salimos de vacaciones, qué vamos a hacer antes y después, y cómo decir «o», «pero», «un poco» y «no te preocupes».",
  "shengci": [
   {
-   "han": "生词（1）",
-   "es": "texto 1, primera parte",
+   "han": "课文一 · 生词",
+   "es": "texto 1",
    "palabras": [
+    {
+     "zh": "放假",
+     "py": "fàngjià",
+     "es": "tomar vacaciones",
+     "ej": [
+      {
+       "zh": "我们|wǒmen 二月|èryuè 放假|fàngjià 。",
+       "es": "Tomamos vacaciones en febrero."
+      },
+      {
+       "zh": "放假|fàngjià 就|jiù 可以|kěyǐ 去|qù 旅行|lǚxíng 。",
+       "es": "Con vacaciones ya se puede viajar."
+      }
+     ]
+    },
     {
      "zh": "月",
      "py": "yuè",
      "es": "mes",
      "ej": [
       {
+       "zh": "现在|xiànzài 是|shì 四月|sìyuè 。",
+       "es": "Ahora es abril."
+      },
+      {
        "zh": "今天|jīntiān 几|jǐ 月|yuè 几|jǐ 号|hào ？",
        "es": "¿Qué fecha es hoy?"
-      },
-      {
-       "zh": "我们|wǒmen 十二月|shí'èryuè 放假|fàngjià 。",
-       "es": "Salimos de vacaciones en diciembre."
-      }
-     ]
-    },
-    {
-     "zh": "号",
-     "py": "hào",
-     "es": "día del mes",
-     "ej": [
-      {
-       "zh": "今天|jīntiān 8|8 月|yuè 29|29 号|hào 。",
-       "es": "Hoy es 29 de agosto."
-      },
-      {
-       "zh": "我|wǒ 打算|dǎsuàn 七月|qīyuè 一号|yīhào 以前|yǐqián 回来|huílái 。",
-       "es": "Pienso volver antes del 1 de julio."
-      }
-     ],
-     "nota": "En la escritura también se usa 日 (rì); al hablar, 号."
-    },
-    {
-     "zh": "中旬",
-     "py": "zhōngxún",
-     "es": "los diez días del medio del mes (del 11 al 20)",
-     "ej": [
-      {
-       "zh": "我|wǒ 大概|dàgài 四月|sìyuè 中旬|zhōngxún 有|yǒu 空儿|kòngr 。",
-       "es": "Más o menos a mediados de abril tengo tiempo libre."
-      },
-      {
-       "zh": "姐姐|jiějie 打算|dǎsuàn 七月|qīyuè 中旬|zhōngxún 去|qù 旅行|lǚxíng 。",
-       "es": "Mi hermana piensa ir de viaje a mediados de julio."
       }
      ]
     },
@@ -69,39 +54,39 @@ window.DANYUAN = {
      "es": "los últimos diez días del mes",
      "ej": [
       {
-       "zh": "哥哥|gēge 打算|dǎsuàn 七月|qīyuè 下旬|xiàxún 去|qù 墨西哥|Mòxīgē 。",
-       "es": "Mi hermano piensa ir a México a fines de julio."
+       "zh": "四月|sìyuè 下旬|xiàxún 。",
+       "es": "A fines de abril."
       },
       {
-       "zh": "我们|wǒmen 八月|bāyuè 下旬|xiàxún 开始|kāishǐ 上课|shàngkè 。",
-       "es": "Empezamos las clases a fines de agosto."
+       "zh": "哥哥|gēge 打算|dǎsuàn 七月|qīyuè 下旬|xiàxún 去|qù 墨西哥|Mòxīgē 。",
+       "es": "Mi hermano piensa ir a México a fines de julio."
       }
      ],
      "nota": "Los primeros diez días son 上旬 (shàngxún)."
     },
     {
-     "zh": "以前",
-     "py": "yǐqián",
-     "es": "antes",
+     "zh": "中旬",
+     "py": "zhōngxún",
+     "es": "los diez días del medio del mes",
      "ej": [
       {
-       "zh": "放假|fàngjià 以前|yǐqián ， 我|wǒ 每天|měitiān 工作|gōngzuò ， 我|wǒ 很|hěn 累|lèi 。",
-       "es": "Antes de las vacaciones trabajo todos los días; estoy muy cansado."
+       "zh": "五月|wǔyuè 中旬|zhōngxún 。",
+       "es": "A mediados de mayo."
       },
       {
-       "zh": "以前|yǐqián ， 我|wǒ 不会|búhuì 说|shuō 汉语|Hànyǔ 。",
-       "es": "Antes no sabía hablar chino."
+       "zh": "我|wǒ 大概|dàgài 四月|sìyuè 中旬|zhōngxún 有|yǒu 空儿|kòngr 。",
+       "es": "Más o menos a mediados de abril tengo tiempo libre."
       }
      ]
     },
     {
      "zh": "以后",
      "py": "yǐhòu",
-     "es": "después",
+     "es": "después; después de…",
      "ej": [
       {
-       "zh": "放假|fàngjià 以后|yǐhòu ， 我|wǒ 可以|kěyǐ 休息|xiūxi 。",
-       "es": "Después de las vacaciones puedo descansar."
+       "zh": "放假|fàngjià 以后|yǐhòu 。",
+       "es": "Después de las vacaciones."
       },
       {
        "zh": "来|lái 这儿|zhèr 以后|yǐhòu ， 他|tā 在|zài 大学|dàxué 学习|xuéxí 。",
@@ -110,49 +95,47 @@ window.DANYUAN = {
      ]
     },
     {
-     "zh": "放假",
-     "py": "fàngjià",
-     "es": "salir de vacaciones; tener vacaciones",
+     "zh": "以前",
+     "py": "yǐqián",
+     "es": "antes; antes de…",
      "ej": [
       {
-       "zh": "我们|wǒmen 什么|shénme 时候|shíhou 放假|fàngjià ？",
-       "es": "¿Cuándo salimos de vacaciones?"
+       "zh": "以前|yǐqián ， 我|wǒ 不会|búhuì 说|shuō 汉语|Hànyǔ 。",
+       "es": "Antes no sabía hablar chino."
       },
       {
-       "zh": "放假|fàngjià 就|jiù 可以|kěyǐ 去|qù 旅行|lǚxíng 。",
-       "es": "Con vacaciones ya se puede viajar."
+       "zh": "我|wǒ 七月|qīyuè 一号|yīhào 以前|yǐqián 回来|huílái 。",
+       "es": "Vuelvo antes del 1 de julio."
+      },
+      {
+       "zh": "放假|fàngjià 以前|yǐqián ， 我|wǒ 在|zài 公司|gōngsī 工作|gōngzuò 。",
+       "es": "Antes de las vacaciones trabajaba en la empresa."
       }
      ]
     },
     {
      "zh": "旅行",
      "py": "lǚxíng",
-     "es": "viajar; viaje",
+     "es": "viajar",
      "ej": [
       {
        "zh": "我|wǒ 想|xiǎng 去|qù 中国|Zhōngguó 旅行|lǚxíng 。",
-       "es": "Quiero ir a viajar a China."
+       "es": "Quiero viajar por China."
       },
       {
        "zh": "你|nǐ 想|xiǎng 去|qù 哪儿|nǎr 旅行|lǚxíng ？",
        "es": "¿Adónde quieres ir de viaje?"
       }
      ]
-    }
-   ]
-  },
-  {
-   "han": "生词（2）",
-   "es": "texto 1, segunda parte",
-   "palabras": [
+    },
     {
      "zh": "或者",
      "py": "huòzhě",
-     "es": "o (en frases que no son preguntas)",
+     "es": "o (en afirmaciones)",
      "ej": [
       {
-       "zh": "茶|chá 或者|huòzhě 咖啡|kāfēi ， 我|wǒ 都|dōu 喜欢|xǐhuan 。",
-       "es": "Té o café, me gustan los dos."
+       "zh": "茶|chá 或者|huòzhě 咖啡|kāfēi ， 都|dōu 可以|kěyǐ 。",
+       "es": "Té o café, cualquiera está bien."
       },
       {
        "zh": "我|wǒ 打算|dǎsuàn 这个|zhège 月|yuè 或者|huòzhě 下|xià 个|gè 月|yuè 去|qù 中国|Zhōngguó 。",
@@ -162,18 +145,35 @@ window.DANYUAN = {
     },
     {
      "zh": "回来",
-     "py": "huílái",
-     "es": "volver (hacia donde está el que habla)",
+     "py": "huílai",
+     "es": "regresar (hacia aquí)",
      "ej": [
       {
        "zh": "你|nǐ 什么|shénme 时候|shíhou 回来|huílái ？",
-       "es": "¿Cuándo vuelves?"
+       "es": "¿Cuándo regresas?"
       },
       {
-       "zh": "你|nǐ 要|yào 晚上|wǎnshàng 9|9 点|diǎn 以前|yǐqián 回来|huílái 。",
+       "zh": "你|nǐ 要|yào 晚上|wǎnshàng 九点|jiǔdiǎn 以前|yǐqián 回来|huílái 。",
        "es": "Tienes que volver antes de las 9 de la noche."
       }
-     ]
+     ],
+     "nota": "回 (huí) solo: 回家 volver a casa, 回学校 volver a la escuela."
+    },
+    {
+     "zh": "号",
+     "py": "hào",
+     "es": "día del mes (fecha)",
+     "ej": [
+      {
+       "zh": "七月|qīyuè 一号|yīhào 。",
+       "es": "El primero de julio."
+      },
+      {
+       "zh": "今天|jīntiān 八月|bāyuè 二十九|èrshíjiǔ 号|hào 。",
+       "es": "Hoy es 29 de agosto."
+      }
+     ],
+     "nota": "En la escritura también 日 (rì)."
     },
     {
      "zh": "可是",
@@ -181,8 +181,8 @@ window.DANYUAN = {
      "es": "pero",
      "ej": [
       {
-       "zh": "我|wǒ 想|xiǎng 去|qù 中国|Zhōngguó 旅行|lǚxíng ， 可是|kěshì 我|wǒ 不会|búhuì 说|shuō 汉语|Hànyǔ 。",
-       "es": "Quiero viajar a China, pero no sé hablar chino."
+       "zh": "我|wǒ 想|xiǎng 去|qù 中国|Zhōngguó ， 可是|kěshì 我|wǒ 的|de 汉语|Hànyǔ 不太|bùtài 好|hǎo 。",
+       "es": "Quiero ir a China, pero mi chino no es muy bueno."
       },
       {
        "zh": "我|wǒ 想|xiǎng 买|mǎi 一台|yìtái 车|chē ， 可是|kěshì 我|wǒ 没有|méiyǒu 钱|qián 。",
@@ -192,12 +192,12 @@ window.DANYUAN = {
     },
     {
      "zh": "有点儿",
-     "py": "yǒudiǎnr",
-     "es": "un poco (algo que no gusta)",
+     "py": "yǒu diǎnr",
+     "es": "un poco (+ adjetivo)",
      "ej": [
       {
-       "zh": "妈妈|māma 有点儿|yǒudiǎnr 担心|dānxīn 。",
-       "es": "Mamá está un poco preocupada."
+       "zh": "这|zhè 本书|běnshū 有点儿|yǒudiǎnr 贵|guì 。",
+       "es": "Este libro es un poco caro."
       },
       {
        "zh": "今天|jīntiān 有点儿|yǒudiǎnr 冷|lěng 。",
@@ -208,7 +208,7 @@ window.DANYUAN = {
     {
      "zh": "担心",
      "py": "dānxīn",
-     "es": "preocuparse; preocupado",
+     "es": "preocuparse",
      "ej": [
       {
        "zh": "我|wǒ 有点儿|yǒudiǎnr 担心|dānxīn 。",
@@ -223,7 +223,7 @@ window.DANYUAN = {
     {
      "zh": "别",
      "py": "bié",
-     "es": "no (para pedir que alguien no haga algo)",
+     "es": "no… (pedir que no se haga algo)",
      "ej": [
       {
        "zh": "别|bié 担心|dānxīn 。",
@@ -241,12 +241,45 @@ window.DANYUAN = {
      "es": "ayudar; ayuda",
      "ej": [
       {
-       "zh": "请|qǐng 帮助|bāngzhù 我|wǒ 。",
-       "es": "Ayúdame, por favor."
+       "zh": "我|wǒ 帮助|bāngzhù 你|nǐ 。",
+       "es": "Te ayudo."
       },
       {
-       "zh": "他|tā 给|gěi 我|wǒ 很多|hěnduō 帮助|bāngzhù 。",
-       "es": "Él me ayuda mucho."
+       "zh": "谢谢|xièxie 你|nǐ 的|de 帮助|bāngzhù 。",
+       "es": "Gracias por tu ayuda."
+      }
+     ]
+    },
+    {
+     "zh": "今年",
+     "py": "jīnnián",
+     "es": "este año",
+     "ej": [
+      {
+       "zh": "今年|jīnnián 是|shì 2026|2026 年|nián 。",
+       "es": "Este año es 2026."
+      }
+     ]
+    },
+    {
+     "zh": "四川",
+     "py": "Sìchuān",
+     "es": "Sichuan (provincia de China)",
+     "ej": [
+      {
+       "zh": "我|wǒ 想|xiǎng 去|qù 四川|Sìchuān 旅行|lǚxíng 。",
+       "es": "Quiero viajar por Sichuan."
+      }
+     ]
+    },
+    {
+     "zh": "云南",
+     "py": "Yúnnán",
+     "es": "Yunnan (provincia de China)",
+     "ej": [
+      {
+       "zh": "我|wǒ 在|zài 云南|Yúnnán 有|yǒu 朋友|péngyou 。",
+       "es": "Tengo amigos en Yunnan."
       }
      ]
     }
@@ -254,16 +287,35 @@ window.DANYUAN = {
   },
   {
    "han": "课文二 · 生词",
-   "es": "texto 2 (solo la lista; falta el diálogo)",
+   "es": "texto 2",
    "palabras": [
+    {
+     "zh": "进来",
+     "py": "jìnlai",
+     "es": "entrar (hacia aquí)",
+     "ej": [
+      {
+       "zh": "可以|kěyǐ 进来|jìnlái 吗|ma ？",
+       "es": "¿Puedo entrar?"
+      },
+      {
+       "zh": "进|jìn 教室|jiàoshì 去|qù 。",
+       "es": "Entrar a la sala de clases."
+      }
+     ]
+    },
     {
      "zh": "找",
      "py": "zhǎo",
-     "es": "buscar",
+     "es": "buscar; querer ver a alguien",
      "ej": [
       {
        "zh": "你|nǐ 找|zhǎo 谁|shéi ？",
        "es": "¿A quién buscas?"
+      },
+      {
+       "zh": "我|wǒ 找|zhǎo 王|Wáng 老师|lǎoshī 。",
+       "es": "Busco a la profesora Wang."
       },
       {
        "zh": "帮|bāng 我|wǒ 找|zhǎo 一|yī 找|zhǎo 吧|ba ！",
@@ -272,17 +324,63 @@ window.DANYUAN = {
      ]
     },
     {
-     "zh": "每",
-     "py": "měi",
-     "es": "cada",
+     "zh": "戴",
+     "py": "dài",
+     "es": "ponerse, llevar (lentes, gorro, reloj, mascarilla)",
      "ej": [
       {
-       "zh": "每|měi 个|gè 人|rén",
-       "es": "cada persona"
+       "zh": "他|tā 不|bù 戴|dài 眼镜|yǎnjìng 。",
+       "es": "Él no usa lentes."
       },
       {
-       "zh": "我|wǒ 每天|měitiān 学习|xuéxí 汉语|Hànyǔ 。",
-       "es": "Estudio chino todos los días."
+       "zh": "我|wǒ 喜欢|xǐhuan 戴|dài 帽子|màozi 。",
+       "es": "Me gusta usar gorro."
+      }
+     ]
+    },
+    {
+     "zh": "副",
+     "py": "fù",
+     "es": "clasificador de pares: lentes, guantes, aros",
+     "ej": [
+      {
+       "zh": "一副|yīfù 眼镜|yǎnjìng 。",
+       "es": "Unos lentes."
+      },
+      {
+       "zh": "一副|yīfù 手套|shǒutào 。",
+       "es": "Un par de guantes."
+      }
+     ]
+    },
+    {
+     "zh": "眼镜",
+     "py": "yǎnjìng",
+     "es": "lentes",
+     "ej": [
+      {
+       "zh": "她|tā 戴|dài 一副|yīfù 眼镜|yǎnjìng 。",
+       "es": "Ella lleva lentes."
+      },
+      {
+       "zh": "因为|yīnwèi 我|wǒ 眼睛|yǎnjing 不好|bùhǎo ， 我|wǒ 每天|měitiān 戴|dài 眼镜|yǎnjìng 。",
+       "es": "Como tengo mala vista, uso lentes todos los días."
+      }
+     ],
+     "nota": "Ojo: 眼睛 (yǎnjing) es «ojos»; 眼镜 (yǎnjìng) es «lentes»."
+    },
+    {
+     "zh": "每",
+     "py": "měi",
+     "es": "cada; todos",
+     "ej": [
+      {
+       "zh": "每|měi 个|gè 人|rén 。",
+       "es": "Cada persona."
+      },
+      {
+       "zh": "每位|měiwèi 老师|lǎoshī 。",
+       "es": "Cada profesor."
       },
       {
        "zh": "你|nǐ 每|měi 一次|yícì 都|dōu 迟到|chídào ！",
@@ -291,29 +389,77 @@ window.DANYUAN = {
      ]
     },
     {
-     "zh": "戴",
-     "py": "dài",
-     "es": "ponerse, llevar (accesorios: lentes, gorro, mascarilla)",
+     "zh": "瘦",
+     "py": "shòu",
+     "es": "delgado",
      "ej": [
       {
-       "zh": "你|nǐ 看|kàn ！ 那|nà 只|zhī 狗|gǒu 戴|dài 眼镜|yǎnjìng ！",
-       "es": "¡Mira! ¡Ese perro lleva lentes!"
+       "zh": "她|tā 很瘦|hěnshòu 。",
+       "es": "Ella es muy delgada."
       },
       {
-       "zh": "我|wǒ 喜欢|xǐhuan 戴|dài 帽子|màozi 。",
-       "es": "Me gusta usar gorro."
+       "zh": "我|wǒ 有|yǒu 两只|liǎngzhī 猫|māo ， 一只|yìzhī 胖胖|pàngpàng 的|de ， 一只|yìzhī 瘦瘦|shòushòu 的|de 。",
+       "es": "Tengo dos gatos, uno gordito y uno flaquito."
       }
-     ],
-     "nota": "La ropa y los zapatos se «ponen» con 穿 (chuān): 穿衣服, 穿牛仔裤, 穿鞋子."
+     ]
     },
     {
-     "zh": "眼镜",
-     "py": "yǎnjìng",
-     "es": "lentes, anteojos",
+     "zh": "高",
+     "py": "gāo",
+     "es": "alto",
      "ej": [
       {
-       "zh": "以前|yǐqián 去|qù 商店|shāngdiàn 要|yào 戴|dài 口罩|kǒuzhào 。",
-       "es": "Antes, para ir a la tienda había que usar mascarilla."
+       "zh": "她|tā 高高|gāogāo 的|de 。",
+       "es": "Ella es altita."
+      },
+      {
+       "zh": "小明|xiǎomíng 很|hěn 高|gāo ， 他|tā 妹妹|mèimei 比较|bǐjiào 矮|ǎi 。",
+       "es": "Xiaoming es alto; su hermana es más bien baja."
+      }
+     ]
+    },
+    {
+     "zh": "头发",
+     "py": "tóufa",
+     "es": "pelo",
+     "ej": [
+      {
+       "zh": "她|tā 的|de 头发|tóufa 很|hěn 漂亮|piàoliang 。",
+       "es": "Su pelo es muy bonito."
+      },
+      {
+       "zh": "她|tā 有|yǒu 很长|hěncháng 的|de 头发|tóufa 。",
+       "es": "Tiene el pelo muy largo."
+      }
+     ]
+    },
+    {
+     "zh": "长",
+     "py": "cháng",
+     "es": "largo",
+     "ej": [
+      {
+       "zh": "她|tā 的|de 头发|tóufa 很长|hěncháng 。",
+       "es": "Tiene el pelo muy largo."
+      },
+      {
+       "zh": "她|tā 有|yǒu 比较|bǐjiào 短|duǎn 的|de 头发|tóufa 。",
+       "es": "Tiene el pelo más bien corto."
+      }
+     ]
+    },
+    {
+     "zh": "穿",
+     "py": "chuān",
+     "es": "vestir, ponerse (ropa, zapatos)",
+     "ej": [
+      {
+       "zh": "他|tā 穿|chuān 一件|yíjiàn 白|bái 衬衫|chènshān 。",
+       "es": "Él lleva una camisa blanca."
+      },
+      {
+       "zh": "他|tā 穿|chuān 红色|hóngsè 的|de T恤|Txù 。",
+       "es": "Lleva una polera roja."
       }
      ]
     },
@@ -323,68 +469,123 @@ window.DANYUAN = {
      "es": "jeans",
      "ej": [
       {
-       "zh": "穿|chuān 牛仔裤|niúzǎikù",
-       "es": "ponerse jeans"
+       "zh": "他|tā 穿|chuān 一条|yìtiáo 牛仔裤|niúzǎikù 。",
+       "es": "Él lleva jeans."
       }
      ]
-    },
-    {
-     "zh": "头发",
-     "py": "tóufa",
-     "es": "pelo (de la cabeza)",
-     "ej": [
-      {
-       "zh": "她|tā 以前|yǐqián 是|shì 长|cháng 头发|tóufa 。",
-       "es": "Antes ella tenía el pelo largo."
-      }
-     ]
-    },
-    {
-     "zh": "长",
-     "py": "cháng",
-     "es": "largo",
-     "ej": [],
-     "nota": "Con otra lectura, zhǎng, significa crecer."
-    },
-    {
-     "zh": "瘦",
-     "py": "shòu",
-     "es": "delgado; flaco",
-     "ej": []
-    },
-    {
-     "zh": "高",
-     "py": "gāo",
-     "es": "alto",
-     "ej": []
     },
     {
      "zh": "刚",
      "py": "gāng",
-     "es": "recién; hace un momento",
+     "es": "recién; hace muy poco",
      "ej": [
       {
-       "zh": "我|wǒ 刚|gāng 吃|chī 了|le 一个|yíge 包子|bāozi 。",
-       "es": "Recién me comí un baozi."
+       "zh": "他|tā 刚|gāng 回家|huíjiā 。",
+       "es": "Acaba de llegar a casa."
+      },
+      {
+       "zh": "她|tā 上|shàng 个|gè 月|yuè 去|qù 北京|Běijīng 了|le ， 今天|jīntiān 早上|zǎoshàng 刚|gāng 回来|huílái 。",
+       "es": "Fue a Pekín el mes pasado y volvió recién esta mañana."
       }
      ]
     },
     {
-     "zh": "再",
-     "py": "zài",
-     "es": "otra vez; de nuevo",
+     "zh": "出去",
+     "py": "chūqu",
+     "es": "salir (hacia allá)",
      "ej": [
       {
-       "zh": "我|wǒ 很|hěn 想|xiǎng 再|zài 一次|yícì 去|qù 。",
-       "es": "Tengo muchas ganas de ir otra vez."
+       "zh": "他|tā 刚|gāng 出去|chūqù 。",
+       "es": "Acaba de salir."
+      },
+      {
+       "zh": "出门|chūmén 。",
+       "es": "Salir de casa."
+      }
+     ]
+    },
+    {
+     "zh": "过",
+     "py": "guò",
+     "es": "pasar (tiempo); cruzar",
+     "ej": [
+      {
+       "zh": "过|guo 十|shí 分钟|fēnzhōng 。",
+       "es": "Diez minutos después."
+      },
+      {
+       "zh": "过|guo 一会儿|yíhuìr 再|zài 来|lái 。",
+       "es": "Vuelve en un rato."
       }
      ]
     },
     {
      "zh": "一会儿",
      "py": "yíhuìr",
-     "es": "un ratito",
-     "ej": []
+     "es": "un rato",
+     "ej": [
+      {
+       "zh": "过|guo 一会儿|yíhuìr 。",
+       "es": "Un rato después."
+      },
+      {
+       "zh": "一会儿|yíhuìr 见|jiàn ！",
+       "es": "¡Hasta dentro de un rato!"
+      },
+      {
+       "zh": "请|qǐng 你|nǐ 等|děng 我|wǒ 一会儿|yíhuìr 。",
+       "es": "Espérame un ratito."
+      }
+     ]
+    },
+    {
+     "zh": "再",
+     "py": "zài",
+     "es": "otra vez; de nuevo; más (tarde)",
+     "ej": [
+      {
+       "zh": "我过|wǒguo 一会儿|yíhuìr 再|zài 来|lái 。",
+       "es": "Vuelvo más tarde."
+      },
+      {
+       "zh": "再说|zàishuō 一遍|yíbiàn 。",
+       "es": "Dilo otra vez."
+      },
+      {
+       "zh": "再|zài 喝|hē 一杯|yìbēi 。",
+       "es": "Un vaso más."
+      }
+     ]
+    },
+    {
+     "zh": "上",
+     "py": "shàng",
+     "es": "subir; arriba",
+     "ej": [
+      {
+       "zh": "你|nǐ 上来|shànglái ！",
+       "es": "¡Sube (hacia aquí)!"
+      },
+      {
+       "zh": "我们|wǒmen 上去|shàngqù 吧|ba 。",
+       "es": "Subamos (hacia allá)."
+      }
+     ]
+    },
+    {
+     "zh": "下",
+     "py": "xià",
+     "es": "bajar; abajo",
+     "ej": [
+      {
+       "zh": "你|nǐ 下来|xiàlái ！",
+       "es": "¡Baja (hacia aquí)!"
+      },
+      {
+       "zh": "我们|wǒmen 下去|xiàqù 吧|ba 。",
+       "es": "Bajemos (hacia allá)."
+      }
+     ]
     }
    ]
   }
@@ -597,6 +798,83 @@ window.DANYUAN = {
      "es": "¿Qué piensas hacer después de las vacaciones?"
     }
    ]
+  },
+  {
+   "h": "Adjetivos repetidos: 高高的, 漂漂亮亮",
+   "py": "AA de · AABB",
+   "why": "Repetir un adjetivo lo hace más vivo y descriptivo. Los de una sílaba se repiten AA (高高, 长长, 红红); los de dos, AABB (高高兴兴, 漂漂亮亮). Como descripción llevan 的 y nunca van con 很.",
+   "casos": [
+    {
+     "zh": "她|tā 瘦瘦|shòushòu|k 的|de 、 高高|gāogāo|k 的|de 、 头发|tóufa 长长|chángcháng|k 的|de 。",
+     "es": "Es flaquita, altita y de pelo largo."
+    },
+    {
+     "zh": "她|tā 有|yǒu 大大|dàdà|k 的|de 眼睛|yǎnjing 、 长长|chángcháng|k 的|de 头发|tóufa 。",
+     "es": "Tiene ojos grandes y pelo largo."
+    },
+    {
+     "zh": "他|tā 高高兴兴|gāogāoxìngxìng|k 去|qù 上学|shàngxué 。",
+     "es": "Se fue contento a la escuela."
+    },
+    {
+     "zh": "干干净净|gāngānjìngjìng|k 的|de 房间|fángjiān 。",
+     "es": "Una pieza bien limpia."
+    },
+    {
+     "zh": "慢慢|mànmàn|k 吃|chī ， 别|bié 着急|zháojí 。",
+     "es": "Come despacio, sin apuro."
+    }
+   ]
+  },
+  {
+   "h": "刚, 一会儿 y 再: recién, un rato, otra vez",
+   "py": "gāng · yíhuìr · zài",
+   "why": "刚 antes del verbo = «recién». 一会儿 es un rato corto; 过一会儿 = «dentro de un rato». 再 = «otra vez / más adelante», siempre para algo que todavía no pasa.",
+   "casos": [
+    {
+     "zh": "她|tā 刚|gāng|k 出去|chūqù 。",
+     "es": "Acaba de salir."
+    },
+    {
+     "zh": "他|tā 刚|gāng|k 走|zǒu 了|le 。",
+     "es": "Recién se fue."
+    },
+    {
+     "zh": "你|nǐ 过|guo 一会儿|yíhuìr|k 再|zài|k 来看|láikàn 看吧|kànba 。",
+     "es": "Vuelve a ver dentro de un rato."
+    },
+    {
+     "zh": "过|guo 一会儿|yíhuìr|k 再|zài|k 来|lái 。",
+     "es": "Vuelve en un rato."
+    },
+    {
+     "zh": "再|zài|k 试一试|shìyishì 。",
+     "es": "Inténtalo otra vez."
+    }
+   ]
+  },
+  {
+   "h": "穿 y 戴: dos formas de «ponerse»",
+   "py": "chuān · dài",
+   "why": "穿 es para ropa y zapatos; 戴 para accesorios: lentes, gorro, reloj, mascarilla, aros. Los lentes se cuentan con 副 (fù).",
+   "casos": [
+    {
+     "zh": "她|tā 穿|chuān|k 一条|yìtiáo 牛仔裤|niúzǎikù 。",
+     "es": "Lleva jeans."
+    },
+    {
+     "zh": "穿|chuān|k 衣服|yīfu 、 穿|chuān|k 鞋子|xiézi 。",
+     "es": "Ponerse ropa, ponerse zapatos."
+    },
+    {
+     "zh": "她|tā 戴|dài|k 一副|yīfù 眼镜|yǎnjìng 。",
+     "es": "Lleva lentes."
+    },
+    {
+     "zh": "以前|yǐqián 去|qù 商店|shāngdiàn 要|yào 戴|dài|k 口罩|kǒuzhào 。",
+     "es": "Antes, para ir a la tienda había que usar mascarilla."
+    }
+   ]
   }
  ],
  "kewen": [
@@ -672,6 +950,72 @@ window.DANYUAN = {
    ]
   },
   {
+   "han": "课文二",
+   "es": "texto 2 · Antonio busca a la profesora Wang",
+   "lineas": [
+    {
+     "who": "安东尼奥",
+     "zh": "请问|qǐngwèn 可以|kěyǐ 进来|jìnlái 吗|ma ？",
+     "es": "Disculpe, ¿puedo entrar?"
+    },
+    {
+     "who": "老师",
+     "zh": "你|nǐ 找|zhǎo 谁|shéi ？",
+     "es": "¿A quién buscas?"
+    },
+    {
+     "who": "安东尼奥",
+     "zh": "我|wǒ 找|zhǎo 王|Wáng 老师|lǎoshī 。",
+     "es": "Busco a la profesora Wang."
+    },
+    {
+     "who": "老师",
+     "zh": "哪|nǎ 位|wèi 王|Wáng 老师|lǎoshī ？ 我们|wǒmen 这儿|zhèr 有|yǒu 两|liǎng 位|wèi 王|Wáng 老师|lǎoshī 。",
+     "es": "¿Cuál profesora Wang? Aquí tenemos dos."
+    },
+    {
+     "who": "安东尼奥",
+     "zh": "我|wǒ 不|bù 知道|zhīdào 她|tā 叫|jiào 什么|shénme 名字|míngzi 。 她|tā 是|shì 女|nǚ 的|de 。",
+     "es": "No sé cómo se llama. Es mujer."
+    },
+    {
+     "who": "老师",
+     "zh": "这儿|zhèr 的|de 老师|lǎoshī 都|dōu 是|shì 女|nǚ 的|de 。",
+     "es": "Aquí todas las profesoras son mujeres."
+    },
+    {
+     "who": "安东尼奥",
+     "zh": "她|tā 戴|dài 一副|yīfù 眼镜|yǎnjìng 。",
+     "es": "Usa lentes."
+    },
+    {
+     "who": "老师",
+     "zh": "在|zài 我们|wǒmen 这儿|zhèr ， 每位|měiwèi 老师|lǎoshī 都|dōu 戴|dài 眼镜|yǎnjìng 。",
+     "es": "Aquí todas las profesoras usan lentes."
+    },
+    {
+     "who": "安东尼奥",
+     "zh": "她|tā 瘦瘦|shòushòu 的|de 、 高高|gāogāo 的|de 、 穿|chuān 一条|yìtiáo 牛仔裤|niúzǎikù 。",
+     "es": "Es flaquita, alta, y lleva jeans."
+    },
+    {
+     "who": "老师",
+     "zh": "哦|ó ， 你|nǐ 要|yào 找|zhǎo 王欢|WángHuān 老师|lǎoshī 。 她|tā 刚|gāng 出去|chūqù 。",
+     "es": "Ah, buscas a la profesora Wang Huan. Acaba de salir."
+    },
+    {
+     "who": "安东尼奥",
+     "zh": "她|tā 大概|dàgài 什么|shénme 时候|shíhou 回来|huílái ？",
+     "es": "¿Más o menos a qué hora vuelve?"
+    },
+    {
+     "who": "老师",
+     "zh": "不|bù 知道|zhīdào 。 你|nǐ 过|guo 一会儿|yíhuìr 再|zài 来看|láikàn 看吧|kànba 。",
+     "es": "No sé. Vuelve a ver dentro de un rato."
+    }
+   ]
+  },
+  {
    "han": "常用句",
    "es": "frases de la clase",
    "lineas": [
@@ -709,6 +1053,22 @@ window.DANYUAN = {
      "who": "大家",
      "zh": "我们|wǒmen 一起|yìqǐ 加油|jiāyóu ！",
      "es": "¡Vamos con todo!"
+    }
+   ]
+  },
+  {
+   "han": "短文",
+   "es": "lectura de la guía (módulo 7)",
+   "lineas": [
+    {
+     "who": "短文",
+     "zh": "今年|jīnnián 六月|liùyuè 下旬|xiàxún ， 我们|wǒmen 学校|xuéxiào 放假|fàngjià 。 我|wǒ 打算|dǎsuàn 七月|qīyuè 上旬|shàngxún 跟|gēn 朋友|péngyou 一起|yìqǐ 去|qù 云南|Yúnnán 旅行|lǚxíng ， 七月|qīyuè 二十|èrshí 号|hào 以前|yǐqián 回来|huílái 。 我|wǒ 的|de 朋友|péngyou 会|huì 说|shuō 一点儿|yìdiǎnr 汉语|Hànyǔ ， 可是|kěshì 我|wǒ 不太|bùtài 会|huì 说|shuō ， 所以|suǒyǐ 我|wǒ 有点儿|yǒudiǎnr 担心|dānxīn 。 王|Wáng 老师|lǎoshī 说|shuō ： “ 别|bié 担心|dānxīn ， 我|wǒ 在|zài 云南|Yúnnán 有|yǒu 朋友|péngyou ， 可以|kěyǐ 请|qǐng 他们|tāmen 帮助|bāngzhù 你们|nǐmen 。 ”",
+     "es": "Este año salimos de vacaciones a fines de junio. Pienso ir a Yunnan con un amigo a principios de julio y volver antes del 20. Mi amigo habla un poco de chino, pero yo casi nada, así que estoy un poco preocupado. La profesora Wang dijo: «No te preocupes, tengo amigos en Yunnan; puedo pedirles que los ayuden»."
+    },
+    {
+     "who": "短文",
+     "zh": "今天|jīntiān 我|wǒ 去|qù 找|zhǎo 王|Wáng 老师|lǎoshī 。 我们|wǒmen 学校|xuéxiào 有|yǒu 两|liǎng 位|wèi 王|Wáng 老师|lǎoshī 。 我|wǒ 要|yào 找|zhǎo 的|de 王|Wáng 老师|lǎoshī 高高|gāogāo 的|de ， 头发|tóufa 长长|chángcháng 的|de ， 戴|dài 眼镜|yǎnjìng ， 穿|chuān 一条|yìtiáo 牛仔裤|niúzǎikù 。 可是|kěshì 她|tā 刚|gāng 出去|chūqù 。 一|yī 位|wèi 老师|lǎoshī 告诉|gàosu 我|wǒ ： “ 她|tā 下午|xiàwǔ 三|sān 点|diǎn 回来|huílái ， 你|nǐ 过|guo 一会儿|yíhuìr 再来|zàilái 吧|ba 。 ”",
+     "es": "Hoy fui a buscar a la profesora Wang. En la escuela hay dos. La que busco es alta, de pelo largo, usa lentes y lleva jeans. Pero acababa de salir. Otra profesora me dijo: «Vuelve a las tres de la tarde; pasa de nuevo en un rato»."
     }
    ]
   }
@@ -898,6 +1258,66 @@ window.DANYUAN = {
    ],
    "ok": 0,
    "fb": "Entrar hacia donde está el que habla: 进来."
+  },
+  {
+   "q": "«Ella es flaquita y alta» (adjetivos repetidos):",
+   "o": [
+    [
+     "她瘦瘦的、高高的。",
+     "tā shòushòu de, gāogāo de"
+    ],
+    [
+     "她很瘦瘦的、很高高的。",
+     "tā hěn shòushòu de, hěn gāogāo de"
+    ]
+   ],
+   "ok": 0,
+   "fb": "Los adjetivos repetidos llevan 的 y no van con 很."
+  },
+  {
+   "q": "«Ella lleva lentes»:",
+   "o": [
+    [
+     "她戴一副眼镜。",
+     "tā dài yí fù yǎnjìng"
+    ],
+    [
+     "她穿一副眼镜。",
+     "tā chuān yí fù yǎnjìng"
+    ]
+   ],
+   "ok": 0,
+   "fb": "Los lentes se «ponen» con 戴; 穿 es para ropa y zapatos."
+  },
+  {
+   "q": "Estoy en casa y le pregunto a alguien que está de viaje: 你什么时候 ___？",
+   "o": [
+    [
+     "回来",
+     "huílái"
+    ],
+    [
+     "回去",
+     "huíqù"
+    ]
+   ],
+   "ok": 0,
+   "fb": "Vuelve hacia donde estoy yo: 回来."
+  },
+  {
+   "q": "«Acaba de salir; vuelve dentro de un rato»:",
+   "o": [
+    [
+     "她刚出去，过一会儿再来吧。",
+     "tā gāng chūqù, guò yíhuìr zài lái ba"
+    ],
+    [
+     "她再出去，过一会儿刚来吧。",
+     "tā zài chūqù, guò yíhuìr gāng lái ba"
+    ]
+   ],
+   "ok": 0,
+   "fb": "刚 = recién (ya pasó); 再 = otra vez (todavía no pasa)."
   }
  ]
 };

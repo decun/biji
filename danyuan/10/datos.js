@@ -1,4 +1,4 @@
-/* Módulo 10 del curso Básico 3, sacado de las presentaciones de clase. Generado con clases/build.py:
+/* Módulo 10 del curso Básico 3, sacado de las presentaciones de clase. Generado con herramientas/modulos.py:
    las frases van compactas «汉字|pinyin», |k marca la palabra clave. */
 window.DANYUAN = {
  "num": 10,
@@ -242,7 +242,7 @@ window.DANYUAN = {
      "es": "médico",
      "ej": [
       {
-       "zh": "这|zhè 是|shì 一位|yīwèi 医生|yīshēng 。 他|tā 在|zài 哪儿|nǎr 工作|gōngzuò ？",
+       "zh": "这|zhè 是|shì 一|yī 位|wèi 医生|yīshēng 。 他|tā 在|zài 哪儿|nǎr 工作|gōngzuò ？",
        "es": "Este es un médico. ¿Dónde trabaja?"
       }
      ]

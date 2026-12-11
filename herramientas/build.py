@@ -283,7 +283,7 @@ M10 = {
 if __name__ == "__main__":
     import os
     for M in (M7, M9, M10):
-        d = f"danyuan/{M['num']}"
+        d = f"/home/claude/biji/danyuan/{M['num']}"
         os.makedirs(d, exist_ok=True)
         js = "/* Módulo %d del curso Básico 3, sacado de las presentaciones de clase. Generado con clases/build.py:\n   las frases van compactas «汉字|pinyin», |k marca la palabra clave. */\nwindow.DANYUAN = " % M["num"] + json.dumps(M, ensure_ascii=False, indent=1) + ";\n"
         open(d + "/datos.js", "w", encoding="utf-8").write(nfc(js))

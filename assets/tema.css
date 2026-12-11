@@ -316,3 +316,9 @@ a.zi-han:hover { background: var(--bar); color: var(--bar-ink); }
 .line-body { display: grid; gap: 2px; min-width: 0; }
 @media (max-width: 520px) { .line { grid-template-columns: 1fr; gap: 4px; } }
 .no-pinyin .case .py { visibility: hidden; }
+
+/* solo palabras (生词) en un módulo */
+.solo-shengci .win:not(.shengci) { display: none; }
+.solo-shengci .voc-ej, .solo-shengci .voc-nota { display: none; }
+.solo-shengci .vocab { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px; }
+.solo-shengci .voc { padding: 10px 12px; }

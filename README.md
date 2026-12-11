@@ -16,8 +16,9 @@ Entradas hasta ahora:
 
 | Ruta | Entrada | Qué es |
 | --- | --- | --- |
-| `/danyuan/7/` | 第七课 你什么时候回来？ | clases del 29/8, 5/9 y 12/9 |
-| `/danyuan/9/` | 第九课 我以前养过鸟儿 | clases del 7/11 y 14/11 |
+| `/danyuan/7/` | 第七课 你什么时候回来？ | clases del 29/8, 5/9, 12/9 y 26/9 |
+| `/danyuan/8/` | 第八课 附近有没有银行？ | clases del 26/9, 3/10 y 10/10, más la guía del 24/10 |
+| `/danyuan/9/` | 第九课 我以前养过鸟儿 | clases del 7/11, 14/11 y 21/11 |
 | `/danyuan/10/` | 第十课 她去医院了 | clases del 28/11 y 5/12 |
 | `/yufa/yaoshi/` | 要是…的话，就… | si…, entonces… |
 | `/wenda/` | 考试问答 | 17 preguntas para el examen: 13 cortas y 4 de un minuto |
@@ -54,7 +55,7 @@ wenda/
 
 ## Agregar o corregir un módulo
 
-El contenido de los módulos se escribe en `herramientas/build.py` en chino normal (sin pinyin) y el script lo convierte al formato compacto con `herramientas/pinyin_cuaderno.py` (jieba + pypinyin, con una lista de lecturas corregidas a mano). Para regenerar: `pip install pypinyin jieba` y `python3 herramientas/build.py` desde la raíz del repo. Si una lectura sale mal, se corrige en el diccionario de frases o en `SPLITS` de `pinyin_cuaderno.py`, no en el `datos.js` generado. Faltan los archivos de las clases del 26/9 al 31/10 (módulo 8 completo y el texto 2 del módulo 7).
+El contenido de los módulos se escribe en chino normal (sin pinyin) en `herramientas/build.py` (base del 7, 9 y 10) y `herramientas/modulos.py` (los completa con las clases del 26/9, 3/10, 10/10 y 21/11, las listas oficiales VOCABULARIO MÓDULO 7/8/9 y la guía de los módulos 7-8, y agrega el 8). `herramientas/pinyin_cuaderno.py` pone el pinyin (jieba + pypinyin, con lecturas corregidas a mano). Para regenerar: `pip install pypinyin jieba` y `python3 herramientas/modulos.py` desde la raíz del repo. Si una lectura sale mal, se corrige en el diccionario de frases o en `SPLITS` de `pinyin_cuaderno.py`, no en el `datos.js` generado. Lo único que falta del curso es el diálogo del texto 2 del módulo 8 (no está en los archivos de clase).
 
 ## Agregar una estructura
 
@@ -84,5 +85,6 @@ Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una v
 | 颜色 | `C` | cambia los colores: pastel, rojo y noche |
 | 答案 | `R` | en `/wenda/`: muestra u oculta las respuestas, para ensayar |
 | 随机 | `A` | en `/wenda/`: salta a una pregunta al azar con la respuesta escondida |
+| 生词 | `W` | en `/danyuan/<n>/`: deja solo las listas de palabras del módulo (palabra, pinyin y significado), para repasar |
 | 播放 | `Espacio` | en `/bishun/`: anima todos los caracteres seguidos; en cada carácter, 播放 lo anima, 一笔 agrega un trazo y 练习 te deja dibujarlo |
 | un toque | `Esc` cierra | en una palabra con pinyin de `/wenda/` o `/yufa/`: abre un infotip con los caracteres animándose, el pinyin, el significado y el enlace a `/bishun/` |
