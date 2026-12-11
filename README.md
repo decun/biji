@@ -17,7 +17,7 @@ Entradas hasta ahora:
 | --- | --- | --- |
 | `/yufa/yaoshi/` | 要是…的话，就… | si…, entonces… |
 | `/wenda/` | 考试问答 | 17 preguntas para el examen: 13 cortas y 4 de un minuto |
-| `/bishun/` | 写汉字 | trazos de cualquier palabra; se llega también tocando tres veces una palabra en `/wenda/` o en `/yufa/` |
+| `/bishun/` | 写汉字 | trazos de cualquier palabra; se llega también desde el infotip que abre un toque sobre una palabra en `/wenda/` o `/yufa/` |
 
 Si más adelante hay vocabulario u otro tipo de apuntes, va en su propia sección al mismo nivel que `yufa/` y `wenda/` (por ejemplo `shengci/` para 生词, palabras nuevas).
 
@@ -32,6 +32,7 @@ assets/
   portada.js          dibuja la portada desde indice.js
   estructura.js       dibuja una página de estructura desde su datos.js
   wenda.js            dibuja las preguntas y respuestas desde wenda/datos.js
+  tema.js             también el infotip de las palabras (carga hanzi-writer y cidian.js al primer toque)
   bishun.js           dibuja los trazos con Hanzi Writer y busca palabras en cidian.js
   cidian.js           词典: caracteres y palabras del cuaderno con pinyin y significado en español
   hanzi/              la librería Hanzi Writer (MIT), copiada para no depender del CDN
@@ -75,4 +76,4 @@ Todo está en `wenda/datos.js`. Las preguntas van en grupos (cada grupo es una v
 | 答案 | `R` | en `/wenda/`: muestra u oculta las respuestas, para ensayar |
 | 随机 | `A` | en `/wenda/`: salta a una pregunta al azar con la respuesta escondida |
 | 播放 | `Espacio` | en `/bishun/`: anima todos los caracteres seguidos; en cada carácter, 播放 lo anima, 一笔 agrega un trazo y 练习 te deja dibujarlo |
-| tres toques | — | en una palabra con pinyin de `/wenda/` o `/yufa/`: abre sus trazos en `/bishun/` |
+| un toque | `Esc` cierra | en una palabra con pinyin de `/wenda/` o `/yufa/`: abre un infotip con los caracteres animándose, el pinyin, el significado y el enlace a `/bishun/` |

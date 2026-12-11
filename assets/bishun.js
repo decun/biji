@@ -157,7 +157,7 @@
     const top = win("笔顺", "bǐshùn", "orden de los trazos");
     top.body.append(buscador(word));
     if (!word) {
-      top.body.append(el("p", "lead", "Escribe una palabra, o toca tres veces cualquier palabra en <span lang='zh-Hans'>问答</span> o en una estructura de <span lang='zh-Hans'>语法</span>, y la verás aquí dibujada trazo por trazo."));
+      top.body.append(el("p", "lead", "Escribe una palabra, o toca una palabra en <span lang='zh-Hans'>问答</span> o en una estructura de <span lang='zh-Hans'>语法</span> y sigue el enlace del infotip, y la verás aquí dibujada trazo por trazo."));
       main.append(top.section);
       const idx = win("索引", "suǒyǐn", "todos los caracteres del cuaderno");
       const ul = el("div", "zi-index");

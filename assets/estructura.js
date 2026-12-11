@@ -25,7 +25,7 @@
   }
   top.body.append(pattern);
   if (E.intro) top.body.append(el("p", "lead", E.intro));
-  top.body.append(el("p", "lead", "Toca <b>tres veces</b> cualquier palabra con pinyin para verla dibujada trazo por trazo (<span lang='zh-Hans'>笔顺</span>)."));
+  top.body.append(el("p", "lead", "Toca cualquier palabra con pinyin: verás cómo se escribe, su significado y un enlace para practicar los trazos."));
   main.append(top.section);
 
   /* --- secciones con casos --- */

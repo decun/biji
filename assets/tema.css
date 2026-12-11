@@ -278,4 +278,20 @@ a.zi-han:hover { background: var(--bar); color: var(--bar-ink); }
 .zi-chip { font-weight: 900; font-size: 1.45rem; line-height: 1; padding: 8px 9px; border: 3px solid var(--edge); color: var(--ink); text-decoration: none; }
 .zi-chip:hover, .zi-chip:focus-visible { background: var(--bar); color: var(--bar-ink); outline: none; }
 .zh .w { cursor: pointer; }
-.zh .w.tapping .rb { outline: 3px solid var(--bar); outline-offset: 2px; }
+.zh .w.open .rb { outline: 3px solid var(--bar); outline-offset: 2px; }
+
+/* ---------- infotip ---------- */
+.tip { position: fixed; z-index: 50; width: min(360px, calc(100vw - 16px)); padding: 10px 12px 12px; display: grid; gap: 8px; background: var(--paper); color: var(--ink); border: 3px solid var(--edge); box-shadow: 6px 6px 0 var(--edge); }
+.tip-wait { margin: 0; font-family: var(--font-pinyin); }
+.tip-head { display: flex; align-items: flex-start; gap: 8px; }
+.tip-head ruby { font-weight: 900; font-size: 1.7rem; line-height: 1.7; }
+.tip-head rt { font-family: var(--font-pinyin); font-weight: 500; font-size: .5em; color: var(--pinyin); padding-bottom: .2em; }
+.no-pinyin .tip-head rt { visibility: hidden; }
+.tip-x { margin-left: auto; font: inherit; font-weight: 700; font-size: 1rem; line-height: 1; padding: 6px 8px; color: var(--ink); background: transparent; border: 3px solid var(--edge); cursor: pointer; }
+.tip-x:hover { background: var(--bar); color: var(--bar-ink); }
+.tip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tip-box { line-height: 0; border: 2px solid var(--edge); background: var(--paper); }
+.tip-box.sin { opacity: .4; }
+.tip-es { font-size: 1rem; line-height: 1.4; }
+.tip-link { font-family: var(--font-pinyin); font-weight: 700; font-size: .95rem; color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--bar); justify-self: start; }
+.tip-link:hover { background: var(--bar); color: var(--bar-ink); }
